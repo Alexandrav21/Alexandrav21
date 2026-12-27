@@ -95,15 +95,6 @@
     <text x="166" y="69" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="800" letter-spacing="2.6" fill="#8b949e" text-transform="uppercase">@alexandrav21</text>
     <text x="166" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="46" font-weight="850" letter-spacing="-1.5" fill="#e6edf3">Alexandra</text>
     <text x="168" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Platform Engineer with 4+ years of experience</text>
-    <a href="https://www.linkedin.com/in/alexandra-vladu/" target="_blank">
-      <text x="168" y="198" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="700" fill="#58a6ff">LinkedIn</text>
-      <line x1="168" y1="202" x2="223" y2="202" stroke="#58a6ff" stroke-opacity="0.75"/>
-    </a>
-    <text x="237" y="198" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#30363d">·</text>
-    <a href="https://dev.to/alexandrav2199" target="_blank">
-      <text x="253" y="198" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="700" fill="#58a6ff">Dev.to</text>
-      <line x1="253" y1="202" x2="292" y2="202" stroke="#58a6ff" stroke-opacity="0.75"/>
-    </a>
     <path d="M166 76 C246 50 330 50 410 77" fill="none" stroke="url(#gs-hero-alexandrav21-github-dark-dark-shine)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
     
     <rect x="0.5" y="0.5" width="859" height="239" rx="19.5" fill="none" stroke="#58a6ff" stroke-opacity="0.62"/>

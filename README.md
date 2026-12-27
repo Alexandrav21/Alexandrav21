@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=alexandrav21"><img src="assets/hero.svg" alt="Alexandra hero visual" /></a>
+<img src="assets/hero.svg" alt="Alexandra hero visual" />
 </p>
 
 <p align="center">
