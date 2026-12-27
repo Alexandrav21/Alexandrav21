@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<img src="https://www.gitskins.com/api/section/wordmark?username=alexandrav21&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F122618599%3Fu%3Ded934dbd1c3ef6214944de99d8a021aa194530be%26v%3D4&v=showcase-wordmark-2" alt="Alexandra wordmark visual" />
+<img src="assets/welcome.svg" alt="Welcome" />
 </p>
 
 <p align="center">
